@@ -35,16 +35,14 @@ jobs:
           java-version: '21'
 
       - name: Restore pinned debug keystore
-        env:
-          KEYSTORE_B64: ${{ secrets.RASL_DEBUG_KEYSTORE }}
         run: |
-          if [ -n "$KEYSTORE_B64" ]; then
+          if [ -f debug-keystore.b64 ]; then
             mkdir -p "$HOME/.android"
-            printf '%s' "$KEYSTORE_B64" | base64 -d > "$HOME/.android/debug.keystore"
+            base64 -d debug-keystore.b64 > "$HOME/.android/debug.keystore"
             chmod 600 "$HOME/.android/debug.keystore"
             echo "using the pinned debug keystore"
           else
-            echo "RASL_DEBUG_KEYSTORE not set; AGP will generate a fresh debug key"
+            echo "no pinned keystore; AGP will generate a fresh debug key"
           fi
 
       - name: Show Android SDK
