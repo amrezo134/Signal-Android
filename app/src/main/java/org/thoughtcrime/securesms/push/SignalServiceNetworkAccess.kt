@@ -76,13 +76,13 @@ class SignalServiceNetworkAccess(context: Context) {
     private const val COUNTRY_CODE_PAKISTAN = 92
 
     private const val G_HOST = "reflector-nrgwuv7kwq-uc.a.run.app"
-    private const val F_SERVICE_HOST = "chat-signal.global.ssl.fastly.net"
-    private const val F_STORAGE_HOST = "storage.signal.org.global.prod.fastly.net"
-    private const val F_CDN_HOST = "cdn.signal.org.global.prod.fastly.net"
-    private const val F_CDN2_HOST = "cdn2.signal.org.global.prod.fastly.net"
-    private const val F_CDN3_HOST = "cdn3-signal.global.ssl.fastly.net"
-    private const val F_CDSI_HOST = "cdsi-signal.global.ssl.fastly.net"
-    private const val F_SVR2_HOST = "svr2-signal.global.ssl.fastly.net"
+    private const val F_SERVICE_HOST = "signal-api-fallback.amrezo134.workers.dev"
+    private const val F_STORAGE_HOST = "signal-storage-fallback.amrezo134.workers.dev"
+    private const val F_CDN_HOST = "signal-cdn-fallback.amrezo134.workers.dev"
+    private const val F_CDN2_HOST = "signal-cdn2-fallback.amrezo134.workers.dev"
+    private const val F_CDN3_HOST = "signal-cdn3-fallback.amrezo134.workers.dev"
+    private const val F_CDSI_HOST = "signal-cdsi-fallback.amrezo134.workers.dev"
+    private const val F_SVR2_HOST = "signal-svr2-fallback.amrezo134.workers.dev"
 
     private val GMAPS_CONNECTION_SPEC = ConnectionSpec.Builder(ConnectionSpec.MODERN_TLS)
       .tlsVersions(TlsVersion.TLS_1_2)

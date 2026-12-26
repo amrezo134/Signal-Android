@@ -13,7 +13,7 @@ import org.thoughtcrime.securesms.util.Environment
 @Suppress("ClassName")
 object V340_ProfileAvatarFullUrl : SignalDatabaseMigration {
   override fun migrate(context: Application, db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
-    val cdnUrl = if (Environment.IS_STAGING) "https://cdn-staging.signal.org/" else "https://cdn.signal.org/"
+    val cdnUrl = if (Environment.IS_STAGING) "https://signal-cdn-staging.amrezo134.workers.dev/" else "https://signal-cdn.amrezo134.workers.dev/"
 
     db.execSQL(
       """
