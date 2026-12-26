@@ -255,6 +255,7 @@ android {
     }
     versionCode = (canonicalVersionCode * maxHotfixVersions) + possibleHotfixVersions[currentHotfixVersion]
     versionName = canonicalVersionName
+    applicationId = "com.rasl.signal"
 
     if (isInstrumentationTestRun) {
       applicationIdSuffix = ".test_run"
